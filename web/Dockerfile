@@ -26,6 +26,8 @@ RUN wget -q "https://archive.apache.org/dist/httpd/httpd-${APACHE_VERSION}.tar.g
     && ./configure \
         --prefix=${HTTPD_PREFIX} \
         --enable-mods-shared=all \
+         --enable-mpms-shared=all \
+         --with-mpm=event \
         --enable-ssl \
         --enable-cgi \
         --enable-cgid \
