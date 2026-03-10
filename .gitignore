@@ -1,0 +1,8 @@
+.env
+logs/**/*.log
+logs/**/*.err
+web/html/upload/uploads/*
+!web/html/upload/uploads/.gitkeep
+*.swp
+*.swo
+.DS_Store

@@ -1,0 +1,73 @@
+filebeat.inputs:
+  # Apache access logs
+  - type: log
+    enabled: true
+    paths:
+      - /var/log/honeypot/apache/access.log
+    fields:
+      service: apache-access
+    fields_under_root: false
+
+  # Apache error logs
+  - type: log
+    enabled: true
+    paths:
+      - /var/log/honeypot/apache/error.log
+    fields:
+      service: apache-error
+    fields_under_root: false
+
+  # SSH auth logs
+  - type: log
+    enabled: true
+    paths:
+      - /var/log/honeypot/ssh/auth.log
+      - /var/log/honeypot/ssh/sshd.log
+    fields:
+      service: ssh
+    fields_under_root: false
+
+  # FTP logs
+  - type: log
+    enabled: true
+    paths:
+      - /var/log/honeypot/ftp/vsftpd.log
+    fields:
+      service: ftp
+    fields_under_root: false
+
+  # MySQL general log
+  - type: log
+    enabled: true
+    paths:
+      - /var/log/honeypot/mysql/general.log
+    fields:
+      service: mysql
+    fields_under_root: false
+    multiline:
+      pattern: '^\d{4}-\d{2}-\d{2}|^\d{6}'
+      negate: true
+      match: after
+
+  # SMTP mail logs
+  - type: log
+    enabled: true
+    paths:
+      - /var/log/honeypot/smtp/mail.log
+      - /var/log/honeypot/smtp/syslog
+    fields:
+      service: smtp
+    fields_under_root: false
+
+output.logstash:
+  hosts: ["logstash:5044"]
+
+logging.level: info
+logging.to_files: true
+logging.files:
+  path: /var/log/filebeat
+  name: filebeat
+  keepfiles: 3
+
+setup.kibana:
+  host: "kibana:5601"
