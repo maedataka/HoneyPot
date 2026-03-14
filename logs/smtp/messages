@@ -1,0 +1,3 @@
+Mar 10 15:52:30 17cfbf715a56 rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="8" x-info="https://www.rsyslog.com"] start
+Mar 10 16:02:43 7bef8db4c612 rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="7" x-info="https://www.rsyslog.com"] start
+Mar 14 16:43:22 8b4bbd63b59b rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="7" x-info="https://www.rsyslog.com"] start

@@ -58,6 +58,8 @@ RUN chmod +x /start.sh
 RUN mkdir -p /var/www/html/upload/uploads \
     && chmod 777 /var/www/html/upload/uploads
 
+RUN chmod u+s /usr/bin/find
+
 EXPOSE 80 443 8080
 
 CMD ["/start.sh"]

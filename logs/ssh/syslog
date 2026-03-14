@@ -1,0 +1,9 @@
+Mar 10 15:52:30 cf8a78f47549 rsyslogd: imklog: cannot open kernel log (/proc/kmsg): Operation not permitted.
+Mar 10 15:52:30 cf8a78f47549 rsyslogd: activation of module imklog failed [v8.2102.0 try https://www.rsyslog.com/e/2145 ]
+Mar 10 15:52:30 cf8a78f47549 rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="8" x-info="https://www.rsyslog.com"] start
+Mar 10 16:02:44 48c496da1fe5 rsyslogd: imklog: cannot open kernel log (/proc/kmsg): Operation not permitted.
+Mar 10 16:02:44 48c496da1fe5 rsyslogd: activation of module imklog failed [v8.2102.0 try https://www.rsyslog.com/e/2145 ]
+Mar 10 16:02:44 48c496da1fe5 rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="8" x-info="https://www.rsyslog.com"] start
+Mar 14 16:43:22 560867f58394 rsyslogd: imklog: cannot open kernel log (/proc/kmsg): Operation not permitted.
+Mar 14 16:43:22 560867f58394 rsyslogd: activation of module imklog failed [v8.2102.0 try https://www.rsyslog.com/e/2145 ]
+Mar 14 16:43:22 560867f58394 rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="8" x-info="https://www.rsyslog.com"] start

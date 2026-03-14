@@ -1,0 +1,15 @@
+Mar 10 15:52:29 17cfbf715a56 postfix/postfix-script[99]: starting the Postfix mail system
+Mar 10 15:52:29 17cfbf715a56 postfix/master[101]: daemon started -- version 3.5.25, configuration /etc/postfix
+Mar 10 15:52:30 17cfbf715a56 rsyslogd: imklog: cannot open kernel log (/proc/kmsg): Operation not permitted.
+Mar 10 15:52:30 17cfbf715a56 rsyslogd: activation of module imklog failed [v8.2102.0 try https://www.rsyslog.com/e/2145 ]
+Mar 10 15:52:30 17cfbf715a56 rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="8" x-info="https://www.rsyslog.com"] start
+Mar 10 16:02:43 7bef8db4c612 postfix/postfix-script[98]: starting the Postfix mail system
+Mar 10 16:02:43 7bef8db4c612 postfix/master[100]: daemon started -- version 3.5.25, configuration /etc/postfix
+Mar 10 16:02:43 7bef8db4c612 rsyslogd: imklog: cannot open kernel log (/proc/kmsg): Operation not permitted.
+Mar 10 16:02:43 7bef8db4c612 rsyslogd: activation of module imklog failed [v8.2102.0 try https://www.rsyslog.com/e/2145 ]
+Mar 10 16:02:43 7bef8db4c612 rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="7" x-info="https://www.rsyslog.com"] start
+Mar 14 16:43:22 8b4bbd63b59b postfix/postfix-script[98]: starting the Postfix mail system
+Mar 14 16:43:22 8b4bbd63b59b postfix/master[100]: daemon started -- version 3.5.25, configuration /etc/postfix
+Mar 14 16:43:22 8b4bbd63b59b rsyslogd: imklog: cannot open kernel log (/proc/kmsg): Operation not permitted.
+Mar 14 16:43:22 8b4bbd63b59b rsyslogd: activation of module imklog failed [v8.2102.0 try https://www.rsyslog.com/e/2145 ]
+Mar 14 16:43:22 8b4bbd63b59b rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="7" x-info="https://www.rsyslog.com"] start
